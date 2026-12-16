@@ -1,0 +1,2 @@
+/* Configuración de servicios. Este proyecto conserva el Firebase del ZIP original. */
+window.SALDO_CONFIG={firebase:{apiKey:"AIzaSyCMmlvOJye1-2WsAFKd284Abv_KyNK_p_c",authDomain:"controla-tu-tarasca-7130e.firebaseapp.com",projectId:"controla-tu-tarasca-7130e",storageBucket:"controla-tu-tarasca-7130e.firebasestorage.app",messagingSenderId:"459630634222",appId:"1:459630634222:web:5791f6b6617fca4dc4bfff"}};
