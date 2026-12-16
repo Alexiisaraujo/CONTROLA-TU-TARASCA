@@ -28,3 +28,11 @@ Subí todos los archivos manteniendo el mismo nivel (raíz) del repositorio. Abr
 
 ## Contabilidad
 El libro diario y el balance general son una base operativa. No reemplazan la validación fiscal/contable brasileña por un contador. El balance depende de que las cuentas y los asientos estén correctamente clasificados.
+
+
+## Corrección de publicación en Vercel y restauración de sesión
+- Se agregó `vercel.json` para indicar que la salida estática es la raíz (`.`) del repositorio.
+- Las referencias a CSS/JS usan rutas `./` para ser claras y consistentes.
+- Al cambiar de página se muestra una pantalla de carga mientras Firebase restaura la sesión; el login solo aparece después de confirmar que no hay una sesión.
+- Si Firebase no está configurado o no carga, se muestra el login con el error correspondiente en lugar de dejar la pantalla de carga.
+- Subí todos los archivos de este ZIP a la raíz del repositorio y reemplazá los existentes. En Vercel, confirmá que Root Directory sea `./` y hacé un nuevo deployment.
