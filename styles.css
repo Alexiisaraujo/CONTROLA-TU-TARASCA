@@ -212,3 +212,58 @@ body.focus-mode .main { background:transparent!important; }
 body.focus-mode .balance-card:after { display:none!important; }
 body.focus-mode .nav-item { padding-top:9px; padding-bottom:9px; }
 body.focus-mode .topbar { margin-bottom:16px; }
+
+/* ── Temas principales y línea premium ── */
+body[data-theme="dark"]{--bg:#101318;--panel:#191e26;--panel2:#222a35;--line:#303a48;--text:#edf1f6;--muted:#9aa6b5;--accent:#c5ced9;--accent2:#8995a4;--shadow:0 18px 45px #0006;color-scheme:dark;background:radial-gradient(ellipse at 15% 0%,#202a38 0,transparent 38%),#101318}
+body[data-theme="dark"] .sidebar{background:#0b0e13;border-color:#28313d}
+body[data-theme="dark"] .balance-card{background:linear-gradient(135deg,#202a38,#111820 80%);border-color:#596879}
+body[data-theme="dark"] .balance-top,body[data-theme="dark"] .balance-foot,body[data-theme="dark"] .balance-split small{color:#d5dde6}
+body[data-theme="dark"] .balance-card h1,body[data-theme="dark"] .balance-split b{color:#fff}
+body[data-theme="light"]{--bg:#f2f4f7;--panel:#fff;--panel2:#e9edf2;--line:#d8dee7;--text:#202b38;--muted:#687789;--accent:#53677e;--accent2:#34495e;--shadow:0 8px 28px #17283a12;color-scheme:light;background:#f2f4f7}
+body[data-theme="light"] .sidebar{background:#fff;border-color:#d8dee7}
+body[data-theme="light"] .brand,body[data-theme="light"] .nav-item{color:#34465a}
+body[data-theme="light"] input,body[data-theme="light"] select,body[data-theme="light"] textarea{background:#fff;color:#202b38}
+body[data-theme="light"] .balance-card{background:linear-gradient(135deg,#263c54,#405a75);border-color:#aeb9c6}
+body[data-theme="light"] .balance-top,body[data-theme="light"] .balance-foot,body[data-theme="light"] .balance-split small,body[data-theme="light"] .balance-card h1,body[data-theme="light"] .balance-split b{color:#fff}
+body[data-theme="black"]{--bg:#08090b;--panel:#111316;--panel2:#1a1c20;--line:#303238;--text:#f4f4f2;--muted:#a1a1a1;--accent:#d4d4d1;--accent2:#888b90;--shadow:0 18px 50px #000a;color-scheme:dark;background:#08090b}
+body[data-theme="black"] .sidebar{background:#050607;border-color:#282a2e}
+body[data-theme="black"] .balance-card{background:linear-gradient(135deg,#242629,#08090b);border:1px solid #77797d}
+body[data-theme="black"] .balance-top,body[data-theme="black"] .balance-foot,body[data-theme="black"] .balance-split small,body[data-theme="black"] .balance-card h1,body[data-theme="black"] .balance-split b{color:#f7f7f5}
+body[data-theme="wine"]{--bg:#190d12;--panel:#28151d;--panel2:#38202a;--line:#56313f;--text:#f6eaf0;--muted:#c0a5b0;--accent:#d5a0ae;--accent2:#a75c73;--shadow:0 18px 45px #0007;color-scheme:dark;background:radial-gradient(ellipse at 80% 0%,#482332,transparent 42%),#190d12}
+body[data-theme="wine"] .sidebar{background:#12090d;border-color:#4c2936}
+body[data-theme="wine"] .balance-card{background:linear-gradient(135deg,#51283a,#1d1017);border-color:#a66a7d}
+body[data-theme="wine"] .balance-top,body[data-theme="wine"] .balance-foot,body[data-theme="wine"] .balance-split small,body[data-theme="wine"] .balance-card h1,body[data-theme="wine"] .balance-split b{color:#fff1f5}
+body[data-theme="silver"]{--bg:#dfe3e8;--panel:#f8f9fb;--panel2:#e8ebef;--line:#c3cad3;--text:#27313d;--muted:#687481;--accent:#737e8b;--accent2:#4e5966;--shadow:0 12px 32px #1c27351a;color-scheme:light;background:linear-gradient(135deg,#d8dde3,#f7f8fa 60%,#cbd1d8)}
+body[data-theme="silver"] .sidebar{background:linear-gradient(180deg,#f7f8fa,#cbd1d8);border-color:#fff}
+body[data-theme="silver"] .brand,body[data-theme="silver"] .nav-item{color:#303b48}
+body[data-theme="silver"] .balance-card{background:linear-gradient(135deg,#596675,#252e38);border-color:#aeb6c0}
+body[data-theme="silver"] .balance-top,body[data-theme="silver"] .balance-foot,body[data-theme="silver"] .balance-split small,body[data-theme="silver"] .balance-card h1,body[data-theme="silver"] .balance-split b{color:#fff}
+body[data-theme="gold"]{--bg:#17140d;--panel:#211d14;--panel2:#30291b;--line:#51452b;--text:#f8f0dc;--muted:#c0b28f;--accent:#d7b66c;--accent2:#a9873e;--shadow:0 18px 50px #0008;color-scheme:dark;background:radial-gradient(ellipse at 80% 0%,#493b1c,transparent 42%),#17140d}
+body[data-theme="gold"] .sidebar{background:#100e09;border-color:#51452b}
+body[data-theme="gold"] .balance-card{background:linear-gradient(135deg,#493a1d,#17130b);border-color:#c5a45b}
+body[data-theme="gold"] .balance-top,body[data-theme="gold"] .balance-foot,body[data-theme="gold"] .balance-split small,body[data-theme="gold"] .balance-card h1,body[data-theme="gold"] .balance-split b{color:#fff5dc}
+.theme-grid button[data-theme="dark"] i{background:linear-gradient(135deg,#101318,#536273)}
+.theme-grid button[data-theme="light"] i{background:linear-gradient(135deg,#fff,#cbd5e1)}
+.theme-grid button[data-theme="black"] i{background:linear-gradient(135deg,#000,#555)}
+.theme-grid button[data-theme="wine"] i{background:linear-gradient(135deg,#270d18,#a34f68)}
+.theme-grid button[data-theme="silver"] i{background:linear-gradient(135deg,#f4f6f8,#7c8794)}
+.theme-grid button[data-theme="gold"] i{background:linear-gradient(135deg,#f5dc94,#8c6828)}
+/* Mobile: header and dashboard cards must reflow instead of colliding or clipping. */
+@media(max-width:720px){
+  .main{width:100%;max-width:100%;min-width:0;padding:16px 12px 94px;overflow-x:hidden}
+  .topbar{width:100%;display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px;margin-bottom:16px}
+  .topbar>div:first-child{flex:1 1 100%;min-width:0}
+  .topbar h2{font-size:clamp(19px,5vw,23px);line-height:1.2;overflow-wrap:anywhere}
+  .top-actions{width:100%;justify-content:flex-end;gap:8px;min-width:0}
+  .top-actions .pill{margin-right:auto}
+  .balance-card{width:100%;min-width:0;padding:19px 17px;border-radius:20px}
+  .balance-card h1{font-size:clamp(27px,8vw,36px);letter-spacing:-1px;overflow-wrap:anywhere;word-break:break-word}
+  .balance-split{display:flex;flex-wrap:wrap;gap:18px 28px}
+  .balance-split>div{min-width:0;flex:1 1 110px}
+  .balance-split b{font-size:14px;overflow-wrap:anywhere}
+  .balance-foot{gap:8px;flex-wrap:wrap;align-items:flex-end}
+  .balance-foot>*{min-width:0}
+  .hero-grid,.quick-side,.page,.section-heading{min-width:0;max-width:100%}
+  .quick-side{grid-template-columns:1fr;gap:8px}
+  .mini-card{min-width:0}
+}
